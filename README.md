@@ -55,7 +55,13 @@ This automatically installs to your `.claude/skills/` directory.
 
 ### Option 2: Claude Code Plugin
 
-Install via Claude Code's built-in plugin system:
+Install via Claude Code's built-in plugin system. The plugin installs all the skills and connects Claude Code to the OriginalVoices MCP server, so there is nothing else to set up. You sign in to OriginalVoices the first time a skill asks the Twins.
+
+```bash
+/plugin install audience-research-skills --marketplace ovlabs/audienceresearchskills
+```
+
+On Claude Code older than 2.1.275, use two steps:
 
 ```bash
 # Add the marketplace
@@ -107,7 +113,7 @@ npx skillkit install ovlabs/audienceresearchskills --list
 
 ## Prerequisites
 
-These skills require access to OriginalVoices Digital Twins via the `ask_twins` function. This is available through the [OriginalVoices MCP server](https://docs.originalvoices.ai).
+These skills require access to OriginalVoices Digital Twins via the `ask_twins` function. This is available through the [OriginalVoices MCP server](https://docs.originalvoices.ai). The Claude Code plugin (Option 2) connects it for you; with any other install option, connect it yourself.
 
 ## Usage
 
