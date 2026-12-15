@@ -1,5 +1,5 @@
 {
-  "name": "audience-research-skills",
+  "name": "originalvoices",
   "displayName": "OriginalVoices",
   "description": "Ask Digital Twins of real people. Connects Claude to OriginalVoices and adds 15 audience research skills: customer research, ICP discovery, idea and feature validation, creative testing, ad copy, landing pages, emails and content.",
   "author": {
@@ -11,6 +11,7 @@
   "license": "MIT",
   "privacyPolicyUrl": "https://www.originalvoices.ai/privacy-policy",
   "keywords": ["audience-research", "market-research", "digital-twins", "customer-research", "ad-copy"],
+  "skills": "./",
   "mcpServers": {
     "originalvoices": {
       "type": "http",

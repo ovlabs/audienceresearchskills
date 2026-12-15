@@ -16,10 +16,10 @@ This repository contains **Agent Skills** for AI agents following the [Agent Ski
 ```
 audienceresearchskills/
 ├── .claude-plugin/
-│   ├── marketplace.json   # Claude Code plugin marketplace manifest
-│   ├── plugin.json        # Plugin manifest: metadata and the OriginalVoices MCP server
-│   └── icon.png           # Plugin icon
-├── skills/                # Agent Skills
+│   └── marketplace.json   # Claude Code plugin marketplace manifest
+├── skills/                # Agent Skills, and the Claude plugin folder
+│   ├── .claude-plugin/    # Plugin manifest and icon
+│   ├── README.md          # Plugin README, shown on the plugin directory listing
 │   └── skill-name/
 │       └── SKILL.md       # Required skill file
 ├── tools/
@@ -123,11 +123,15 @@ description: Use this skill to conduct deep qualitative customer research. Trigg
 
 ## Claude Code Plugin
 
-This repo also serves as a plugin and a plugin marketplace. The plugin manifest at `.claude-plugin/plugin.json` connects the OriginalVoices MCP server, and every skill under `skills/` is included automatically, so a new skill needs no manifest change. Install via:
+This repo also serves as a plugin marketplace, and the `skills/` folder is the plugin. The manifest at `skills/.claude-plugin/plugin.json` connects the OriginalVoices MCP server, and every skill folder is included automatically, so a new skill needs no manifest change.
+
+The Claude plugin directory installs only the `skills/` folder and restricts what it may contain. Keep it to skill folders, the plugin README and the `.claude-plugin/` folder: no scripts, and no instruction files such as `AGENTS.md`.
+
+Install via:
 
 ```bash
 /plugin marketplace add ovlabs/audienceresearchskills
-/plugin install audience-research-skills
+/plugin install originalvoices
 ```
 
 ## Git Workflow
