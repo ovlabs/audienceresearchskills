@@ -10,9 +10,9 @@
   },
   "plugins": [
     {
-      "name": "audience-research-skills",
+      "name": "originalvoices",
       "description": "The OriginalVoices connection and 15 audience research skills powered by Digital Twins: deep customer research, ICP discovery, idea and feature validation, creative testing, ad copy generation, landing page optimization, email campaigns, brand messaging, and content optimization",
-      "source": "./"
+      "source": "./skills"
     }
   ]
 }
